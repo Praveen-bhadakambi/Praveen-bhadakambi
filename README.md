@@ -5,17 +5,28 @@ Computer Science graduate from Bengaluru, looking for my first role as a **Softw
 📍 Bengaluru, India (open to remote)
 🎓 B.E. Computer Science & Engineering, Atria Institute of Technology (VTU), 2026, CGPA 8.2/10
 🗣️ English, Kannada
+💼 Open to: Software Engineer · Python / Backend Developer · AI Engineer · Apprenticeships
 
 ---
 
-## What I'm working on
+## Featured project
 
-- **Internal Knowledge Base Assistant**: a RAG-based Q&A tool over internal documents, using PostgreSQL with pgvector *(in progress)*
-- Getting stronger at **SQL** and **data structures & algorithms** through regular practice on LeetCode
+### [Sourcewise](https://github.com/Praveen-bhadakambi/sourcewise): permission-aware Q&A over internal documents
+A RAG assistant for company knowledge bases. Employees ask questions and get answers with citations, and they only see answers drawn from documents they're allowed to access.
+- Hybrid retrieval over PostgreSQL with pgvector, running in Docker
+- Answers generated through Groq, with source citations (including PDF page numbers)
+- Says "not found" when the documents don't cover the question, instead of guessing
+- JWT login with role checks, so retrieval respects each user's department and permissions
+- Automated tests covering the permission rules
+- Chat-style web interface with dark mode and a mobile layout
+
+`Python` `FastAPI` `PostgreSQL` `pgvector` `Docker` `Groq` `JWT`
+
+*Actively being built. Evaluation set and final polish are next.*
 
 ---
 
-## Projects
+## Other projects
 
 ### [Text-to-SQL Query Agent](https://github.com/Praveen-bhadakambi/text-to-sql-agent)
 Ask a question in plain English, get back a SQL query and its results.
@@ -46,10 +57,25 @@ A Flask and SQLite URL shortener, built as part of my final-year coursework.
 | | |
 |---|---|
 | **Languages** | Python, SQL |
-| **Backend** | FastAPI, Flask, REST APIs |
+| **Backend** | FastAPI, Flask, REST APIs, JWT auth |
 | **AI / ML** | LLM APIs (Groq), RAG, SentenceTransformers, spaCy, scikit-learn |
-| **Data** | SQLite, PostgreSQL (learning) |
-| **Tools** | Git, GitHub, VS Code |
+| **Data** | PostgreSQL (pgvector), SQLite |
+| **Tools** | Git, GitHub, Docker, VS Code |
+
+---
+
+## Currently
+
+- Building and documenting **Sourcewise**
+- Sharpening **SQL** and **data structures & algorithms** with regular practice on [LeetCode](https://leetcode.com/u/praveenb_dev/)
+
+---
+
+## Experience and achievements
+
+- **AI with Cloud Computing Intern**, SuprMentr Technologies (Feb–May 2026): built the Resume Keyword Matcher
+- Participant, **HackerRank Orchestrate** (October 2026), in-person build session at HackerRank's Bangalore office
+- Optum STEM Scholarship recipient
 
 ---
 
@@ -67,20 +93,6 @@ A Flask and SQLite URL shortener, built as part of my final-year coursework.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-praveen--bhadakambi-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/praveen-bhadakambi/)
 [![Email](https://img.shields.io/badge/Email-praveenbhadakambi@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:praveenbhadakambi@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-praveenb__dev-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/praveenb_dev/)
 
-I'm happy to talk about backend work, AI engineering, or anything I could learn from. Feel free to reach out.
-
-<!--
-**Praveen-bhadakambi/Praveen-bhadakambi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Happy to talk about backend work, AI engineering, or anything I could learn from. Feel free to reach out.
