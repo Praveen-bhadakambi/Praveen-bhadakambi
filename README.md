@@ -2,7 +2,7 @@
 
 Computer Science graduate from Bengaluru, looking for my first role as a **Software Engineer** (Python / Backend / AI). I like building small, working things end to end: an API, a database behind it, and an LLM when it actually helps.
 
-📍 Bengaluru, India (open to remote)
+📍 Bengaluru, India (open to Onsite, Hybrid, Remote)
 🎓 B.E. Computer Science & Engineering, Atria Institute of Technology (VTU), 2026, CGPA 8.2/10
 🗣️ English, Kannada
 💼 Open to: Software Engineer · Python / Backend Developer · AI Engineer · Apprenticeships
@@ -24,7 +24,7 @@ A RAG assistant for company knowledge bases. Employees ask questions and get ans
 
 *Still in progress. Evaluation set and documentation are next.*
 
-### [AI Accountant](https://github.com/Praveen-bhadakambi/REPLACE-WITH-REPO-NAME): finance Q&A on Telegram
+### [AI Accountant](https://github.com/Praveen-bhadakambi/ai-accountant): finance Q&A on Telegram
 A Telegram bot that answers plain-English financial questions about a restaurant chain, using a dataset of 8 Bengaluru outlets (Sep–Nov 2026).
 - Ingestion pipeline that loads and validates the raw data into SQLite
 - Calculation engine for the numbers, with money handled using Decimal to avoid rounding errors
