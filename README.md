@@ -9,7 +9,7 @@ Computer Science graduate from Bengaluru, looking for my first role as a **Softw
 
 ---
 
-## Featured project
+## Featured projects
 
 ### [Sourcewise](https://github.com/Praveen-bhadakambi/sourcewise): permission-aware Q&A over internal documents
 A RAG assistant for company knowledge bases. Employees ask questions and get answers with citations, and they only see answers drawn from documents they're allowed to access.
@@ -17,12 +17,21 @@ A RAG assistant for company knowledge bases. Employees ask questions and get ans
 - Answers generated through Groq, with source citations (including PDF page numbers)
 - Says "not found" when the documents don't cover the question, instead of guessing
 - JWT login with role checks, so retrieval respects each user's department and permissions
-- Automated tests covering the permission rules
+- 119 automated tests, including tests for the permission rules
 - Chat-style web interface with dark mode and a mobile layout
 
 `Python` `FastAPI` `PostgreSQL` `pgvector` `Docker` `Groq` `JWT`
 
-*Actively being built. Evaluation set and final polish are next.*
+*Still in progress. Evaluation set and documentation are next.*
+
+### [AI Accountant](https://github.com/Praveen-bhadakambi/REPLACE-WITH-REPO-NAME): finance Q&A on Telegram
+A Telegram bot that answers plain-English financial questions about a restaurant chain, using a dataset of 8 Bengaluru outlets (Sep–Nov 2026).
+- Ingestion pipeline that loads and validates the raw data into SQLite
+- Calculation engine for the numbers, with money handled using Decimal to avoid rounding errors
+- LLM layer (Groq) that works out what the user is asking
+- Tested with Pytest
+
+`Python` `FastAPI` `Pandas` `SQLAlchemy` `SQLite` `Telegram Bot API` `Groq` `Pydantic` `Pytest`
 
 ---
 
@@ -52,6 +61,13 @@ A Flask and SQLite URL shortener, built as part of my final-year coursework.
 
 ---
 
+## Open source contributions
+
+- [foundf #12](https://github.com/chengfengxu1994/foundf/pull/12): migrated the FastAPI app to the lifespan event handler (issue #5)
+- [inptdesk #8](https://github.com/Anaximandr0s/inptdesk/pull/8): fixed the ticket ID parser and added tests (issue #4)
+
+---
+
 ## Tech I work with
 
 | | |
@@ -59,8 +75,8 @@ A Flask and SQLite URL shortener, built as part of my final-year coursework.
 | **Languages** | Python, SQL |
 | **Backend** | FastAPI, Flask, REST APIs, JWT auth |
 | **AI / ML** | LLM APIs (Groq), RAG, SentenceTransformers, spaCy, scikit-learn |
-| **Data** | PostgreSQL (pgvector), SQLite |
-| **Tools** | Git, GitHub, Docker, VS Code |
+| **Data** | PostgreSQL (pgvector), SQLite, SQLAlchemy, Pandas |
+| **Tools** | Git, GitHub, Docker, VS Code, Pytest, Telegram Bot API |
 
 ---
 
@@ -71,10 +87,10 @@ A Flask and SQLite URL shortener, built as part of my final-year coursework.
 
 ---
 
-## Experience and achievements
+## Background
 
-- **AI with Cloud Computing Intern**, SuprMentr Technologies (Feb–May 2026): built the Resume Keyword Matcher
-- Participant, **HackerRank Orchestrate** (October 2026), in-person build session at HackerRank's Bangalore office
+- Intern at SuprMentr, where I built the Resume Keyword Matcher
+- Participated in a hackathon during college
 - Optum STEM Scholarship recipient
 
 ---
